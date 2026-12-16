@@ -5,4 +5,4 @@ metadata:
   name: mycm
 data:
   PORT: "8080"
-  ENV: "dev"
+  ENV: "test"
